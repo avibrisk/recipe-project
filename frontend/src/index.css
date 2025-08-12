@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Apply the Hebrew font to the whole body */
+body {
+  font-family: 'Assistant', sans-serif;
+}
